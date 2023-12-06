@@ -14,5 +14,5 @@
 ***
 
 
-[⏳ | Standups]()
+[⏳ | Daily Standups]()
 
