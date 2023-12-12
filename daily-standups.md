@@ -1,4 +1,4 @@
-## Daily standup log 🍿
+## Daily Standup-log 🍿
 Hier houden we bij wat er is besproken en hoever we zijn met onze taken.
 
 ## Structuur van de standups
