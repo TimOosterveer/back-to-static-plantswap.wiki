@@ -11,3 +11,7 @@ Hier houden we bij wat er is besproken en hoever we zijn met onze taken.
 > 06-12
 
 vandaag hebben we besproken op welke manier we onze pagina willen renderen. We zijn eruit om SSG te gaan gebruiken. Wij hebben hiervoor gekozen omdat PlantSwap niet elke dag nieuwe data ophaalt. Daarnaast hebben we het projectboard opnieuw ingericht en de taken onderling verdeeld.
+
+> 11-12
+
+Vandaag hebben we gezamenlijk de daily stand-up gehouden op Microsoft Teams. Tijdens deze bijeenkomst hebben we een grondige blik geworpen op de resterende taken en hebben we de taakverdeling opnieuw doorgenomen, om ervoor te zorgen dat iedereen goed op de hoogte is, hebben we nogmaals de planning doorgenomen en enkele laatste details besproken. We zijn er zeker van dat iedereen duidelijk voor ogen heeft wat er nog moet worden gedaan tegen woensdag, de dag van de presentatie.
