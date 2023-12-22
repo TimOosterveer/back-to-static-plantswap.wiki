@@ -20,4 +20,6 @@ Vandaag hebben we gezamenlijk de daily stand-up gehouden op Microsoft Teams. Tij
 
 Omdat we allemaal gefocust waren op onze creatieve coding opdracht, hebben we besloten om sommige dagen geen stand-ups te houden, omdat die niet waardevol zouden zijn. Ten slotte hebben we gezamenlijk besloten om deze sprint geen afspraak met de opdrachtgever te plannen maar die te verschuiven naar 28 januari. We hebben een duidelijk beeld van wat er nog moet gebeuren voor de laatste sprint met de opdrachtgever hier zijn **issues** van gemaakt in het projectboard.
 
-> retrospect
+> retrospect 22/12
+
+Vandaag hebben we besproken wat er nog moet gebeuren voor onze laatste sprint. Daarvoor hebben wij een nieuw projectbord aangemaakt en alle onderdelen opnieuw in kaart gebracht. In de beschrijving hebben we specifiek genoteerd wat er nog moet worden opgelost. Dit pakken we gezamenlijk ook echt aan in sprint 18.
