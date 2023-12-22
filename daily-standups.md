@@ -19,3 +19,5 @@ Vandaag hebben we gezamenlijk de daily stand-up gehouden op Microsoft Teams. Tij
 > daily standups break
 
 Omdat we allemaal gefocust waren op onze creatieve coding opdracht, hebben we besloten om sommige dagen geen stand-ups te houden, omdat die niet waardevol zouden zijn. Ten slotte hebben we gezamenlijk besloten om deze sprint geen afspraak met de opdrachtgever te plannen maar die te verschuiven naar 28 januari. We hebben een duidelijk beeld van wat er nog moet gebeuren voor de laatste sprint met de opdrachtgever hier zijn **issues** van gemaakt in het projectboard.
+
+> retrospect
