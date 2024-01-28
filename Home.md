@@ -2,7 +2,7 @@
 
 [🔎 | Analyseren](https://github.com/TimOosterveer/back-to-static-plantswap/wiki/1.-Analyseren)
 
-[✏ | Ontwerpen](https://github.com/TimOosterveer/back-to-static-plantswap/wiki/2.-Vormgeving)
+[✏ | Ontwerpen](https://github.com/TimOosterveer/back-to-static-plantswap/wiki/2.-Vormgeven)
 
 [🛠 | Bouwen](https://github.com/TimOosterveer/back-to-static-plantswap/wiki/3.-Bouwen)
 
