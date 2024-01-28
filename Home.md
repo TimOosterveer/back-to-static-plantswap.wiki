@@ -1,14 +1,14 @@
 # Plantswap | Back to static
 
-[🔎 | Analyseren]()
+[🔎 | Analyseren](https://github.com/TimOosterveer/back-to-static-plantswap/wiki/1.-Analyseren)
 
-[✏ | Ontwerpen]()
+[✏ | Ontwerpen](https://github.com/TimOosterveer/back-to-static-plantswap/wiki/2.-Vormgeving)
 
-[🛠 | Bouwen]()
+[🛠 | Bouwen](https://github.com/TimOosterveer/back-to-static-plantswap/wiki/3.-Bouwen)
 
-[📥 | Integreren]()
+[📥 | Integreren](https://github.com/TimOosterveer/back-to-static-plantswap/wiki/4.-Integreren)
 
-[🧩 | Testen]()
+[🧩 | Testen](https://github.com/TimOosterveer/back-to-static-plantswap/wiki/5.-Testen)
 
 
 ***
