@@ -14,5 +14,5 @@
 ***
 
 
-[⏳ | Daily Standups]()
+[⏳ | Daily Standups](https://github.com/TimOosterveer/back-to-static-plantswap/wiki/daily-standups)
 
